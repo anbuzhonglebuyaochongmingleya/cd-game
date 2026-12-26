@@ -1,4 +1,4 @@
-changeFigure:none;
+changeFigure:none -next;
 changeBg:heibeijing.png;
 intro:序章
   -fontSize=large
@@ -62,4 +62,4 @@ changeBg:heibeijing.png -next;
 不管了，先许个愿吧o(*￣▽￣*)ブ;
 changeBg:xuzhang/xuzhang-dangao.jpg -next;
 我的愿望是———
-choose:我们一起去奇幻的世界冒险吧:404notfound.txt|我们一起化作一滴雨吧:404notfound.txt|像这样一起度过平凡的一天吧:404notfound.txt;
+choose:我们一起去奇幻的世界冒险吧:qihuan/qihuan-zhu.txt|我们一起化作一滴雨吧:404notfound.txt|像这样一起度过平凡的一天吧:404notfound.txt;

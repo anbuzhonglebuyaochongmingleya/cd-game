@@ -1,4 +1,5 @@
-changeFigure:none;
+setTextbox:hide;
+changeFigure:none -next;
 changeBg:heibeijing.png;
 changeBg:xuzhang/xuzhang-dangao.jpg;
 :我的愿望是——— -notend;
