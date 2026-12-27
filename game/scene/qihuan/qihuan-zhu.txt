@@ -60,9 +60,9 @@ changeFigureDiff:lmy漫画风/lmy-zhoumeimiyanxiao.png -next;
 我们就只好来 可以用《影之书》背景图稍微改改的 天神小学了;
 changeFigureDiff:lmy漫画风/lmy-pingchang.png -next;
 有时候真想把作者打一顿呢;
-cd:欸，别这么说呀，你不就是作者吗？;
+cd:别这么说呀，你不就是作者吗？;
 changeFigureDiff:lmy漫画风/lmy-miyanxiao.png -next;
-你的朋友:不是哦，我不是那个被生活挤在缝隙中没有办法来看你的失败者;
+你的朋友:不是哦，作者她并没有我这样的勇气来见你呢;
 changeFigureDiff:lmy漫画风/lmy-pingchang.png -next;
 我是她理想的状态，我是她自由的心，我做到所有她想做或者不想做的事，总有一天我会取代她;
 wait:2000;
@@ -84,4 +84,4 @@ changeFigure:none -next;
 你低头看了一眼，但脚下太过黑暗，简直到了反常的程度，你甚至看不见你的鞋面;
 毫无疑问，看不见的地板上一定存在着什么，或许与空气中这股让人无法忽视的味道有关;
 于是，你决定———
-choose:只踏足她踩过的地方:qihuan/qihuan-genzou.txt|忽视她的建议，随意地走:404notfound.txt;
+choose:只踏足她踩过的地方:qihuan/qihuan-genzou.txt|忽视她的建议，随意地走:qihuan/qihuan-suiyizou.txt;

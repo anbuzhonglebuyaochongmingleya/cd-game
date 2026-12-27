@@ -1,5 +1,5 @@
 changeFigureDiff:lmy漫画风/lmy-miyanxiao.png -next;
-你的朋友:好，那就让我们下次再见吧~;
+你的朋友:好，那就让我们下次再见吧;
 : -notend;
 changeFigure:none
   -duration=3000

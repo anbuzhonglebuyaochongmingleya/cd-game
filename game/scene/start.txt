@@ -36,5 +36,5 @@ changeFigureDiff:lmy漫画风/lmy2-xiao.png -next;
 比如现在这一身衣服就是我最常穿的一套;
 changeFigureDiff:lmy漫画风/lmy-miyanzhangzuixiao.png -next;
 就拜托你海涵啦~;
-setTextbox:hide;
+: -notend;
 callScene:xuzhang.txt;

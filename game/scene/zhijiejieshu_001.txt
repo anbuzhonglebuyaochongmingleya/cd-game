@@ -1,0 +1,23 @@
+changeFigureDiff:lmy漫画风/lmy-miyanxiao.png -next;
+你的朋友:好，那就让我们下次再见吧;
+changeFigureDiff:lmy漫画风/lmy-zhoumeixiao.png -next;
+可别想着在立绘消失的时候偷偷看背景图！我会遮住它直到背景完全消失再走的！
+: -notend;
+changeBg:heibeijing.png
+  -ease=easeInOut
+  -duration=3000
+  -enterDuration=3000
+  -exitDuration=3000
+  -ignoreDefault
+  -next;
+wait:1500;
+changeFigure:none -next;
+changeBg:biaoti.jpg
+  -ease=easeInOut
+  -duration=3000
+  -enterDuration=3000
+  -exitDuration=3000
+  -ignoreDefault
+  -next;
+wait:3000;
+end;
